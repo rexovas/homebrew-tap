@@ -2,25 +2,25 @@
 cask "session-protect" do
   binary "session-protect", target: "sp"
 
-  version "1.8.0"
+  version "1.8.1"
 
   on_macos do
     on_arm do
-      sha256 "8d23dd720d675ae0a54c734124e4abd5d45201814147ca39f76c9f68a9cae124"
+      sha256 "8c4306000c88ad1c33d9f2de5208d83e143ba2ef058d7fdf32a70c326fa9fe56"
       url "https://github.com/rexovas/session-protect/releases/download/v#{version}/session-protect_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "17db15845c1af5097fcc15f3ed91cd8b56478457f2a6a942d8a928a612debf43"
+      sha256 "c0227a9c99527065f028d3eab14610d3d26dfdc12439f5c23ef54829119af616"
       url "https://github.com/rexovas/session-protect/releases/download/v#{version}/session-protect_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "82654b4b34c3ea4edb869113b181f7ba86e0b2a0e67715801d8317aaf8c3c6b5"
+      sha256 "a55ad4bd454f786517f6d3e34e043f652d6b9baebe10d631d8891f5fbaaf8b06"
       url "https://github.com/rexovas/session-protect/releases/download/v#{version}/session-protect_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "d8f9164c7afe07524641c9282c913e228a1454c0e7266af175c22f2e45bf487e"
+      sha256 "987fe7307c2ccd144224ec82bd288ed2ad6f5abb60368985db272d8454af8513"
       url "https://github.com/rexovas/session-protect/releases/download/v#{version}/session-protect_#{version}_linux_amd64.tar.gz"
     end
   end
